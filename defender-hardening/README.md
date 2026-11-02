@@ -24,3 +24,23 @@ Le hardening doit réduire le risque sans casser inutilement l'usage légitime d
 ## Statut
 
 Périmètre identifié — README de cadrage publié ; le guide détaillé reste à ajouter.
+
+## Référence externe — winPEAS PowerShell
+
+- [Consulter winPEAS.ps1 dans le dépôt PEASS-ng](https://github.com/peass-ng/PEASS-ng/blob/master/winPEAS/winPEASps1/winPEAS.ps1)
+- [Accéder au fichier source brut](https://raw.githubusercontent.com/peass-ng/PEASS-ng/master/winPEAS/winPEASps1/winPEAS.ps1)
+- [Projet amont PEASS-ng](https://github.com/peass-ng/PEASS-ng)
+
+Cette variante PowerShell aide à inventorier un environnement Windows et à repérer des configurations susceptibles de permettre une élévation de privilèges. Le script comprend notamment des contrôles de permissions et de chemins de services non entourés de guillemets. Un signalement reste une piste à vérifier dans son contexte.
+
+### Utilité dans ce laboratoire
+
+Relier les constats d'énumération à des vérifications manuelles, puis documenter les corrections et leur effet. Cette référence complète les travaux de durcissement ; aucun rapport de test de ce script n'est publié ici.
+
+### Utilisation et traçabilité
+
+Utiliser sur ses machines ou dans un périmètre explicitement autorisé. Lire le code avant exécution et consigner le commit utilisé : le lien sur `master` évolue. Les sorties peuvent contenir des informations sensibles ; les anonymiser avant publication.
+
+**Attribution :** projet PEASS-ng et contributeurs ; l'en-tête du script attribue cette adaptation à **@RandolphConley**. Merci pour ce travail partagé.
+
+Référence consultée le **2 novembre 2026**. Le script n'a pas été exécuté pour cet ajout documentaire.
