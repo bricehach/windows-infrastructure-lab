@@ -116,6 +116,10 @@ Repository actif et en construction progressive.
 - [Réparation avancée du démarrage Windows 10/11](boot-repair/) — guide Markdown.
 - [Analyse avancée des BSOD Windows 10/11](bsod/) — guide Markdown.
 
+### Références externes
+
+- [winPEAS PowerShell — source PEASS-ng et contexte d'utilisation](defender-hardening/README.md#référence-externe--winpeas-powershell) : énumération Windows, permissions et pistes de durcissement.
+
 ### À publier ou structurer
 
 - Compte administrateur local et vérifications post-installation ;
