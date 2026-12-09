@@ -68,6 +68,7 @@ Les contenus seront classés selon quatre formats :
 | [winget/](winget/) | Maintenance et mise à jour des applications |
 | [drivers-bios/](drivers-bios/) | Pilotes, BIOS, compatibilité et diagnostic |
 | [audit-cmd/](audit-cmd/) | Audit, diagnostic et réparations Windows avec l’invite de commandes |
+| [audit-powershell/](audit-powershell/) | Audit automatisé Windows 11 avec PowerShell, rapport HTML et vérifications de sécurité |
 | [boot-repair/](boot-repair/) | [Guide avancé de réparation du démarrage](boot-repair/guide-avance-demarrage-windows-10-11.md) |
 | [bsod/](bsod/) | [Guide avancé d’analyse des BSOD](bsod/guide-analyse-bsod-windows-10-11.md) |
 | [event-logs/](event-logs/) | Journaux Windows et Event ID utiles |
@@ -110,6 +111,8 @@ L'objectif est de montrer non seulement **ce qui fonctionne**, mais aussi **comm
 Repository actif et en construction progressive.
 
 ### Publié
+
+- [Audit automatisé Windows 11 avec PowerShell](audit-powershell/) — script V1.0 testé sur un poste réel, documentation et feuille de route V2.
 
 - [Audit et maintenance Windows 10/11 avec CMD](audit-cmd/) — cours pédagogique en Markdown et Word.
 - [Installation, mise à niveau et dépannage Windows 10/11](installation/) — notes de cours en Markdown.
