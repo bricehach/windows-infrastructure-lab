@@ -2,6 +2,15 @@
 
 Cette section regroupera les mesures de durcissement Windows et la configuration de Microsoft Defender dans une logique contrôlée et documentée.
 
+## Kit portable — prototype v0.1.0
+
+- [Guide d'utilisation et confidentialité](PORTABLE-AUDIT.md)
+- [Audit-Defender.ps1](scripts/Audit-Defender.ps1) : collecte locale HTML/JSON sans modification de configuration.
+- [Run-Audit-Defender.cmd](scripts/Run-Audit-Defender.cmd) : lanceur Windows.
+- [Compare-DefenderConfig.ps1](scripts/Compare-DefenderConfig.ps1) : comparaison avant/après, export CSV facultatif.
+- [Plan de validation](TESTING.md) et [historique / feuille de route](CHANGELOG.md).
+- [Audit Windows général](../audit-powershell/) : collecte système et matériel complémentaire.
+
 ## Sujets prévus
 
 - Microsoft Defender Antivirus
@@ -23,7 +32,7 @@ Le hardening doit réduire le risque sans casser inutilement l'usage légitime d
 
 ## Statut
 
-Périmètre identifié — README de cadrage publié ; le guide détaillé reste à ajouter.
+Prototype portable v0.1.0 publié ; validation Windows réelle à effectuer. Les profils et scripts de correction restent à développer. Le guide de hardening complet reste à consolider.
 
 ## Référence externe — winPEAS PowerShell
 
