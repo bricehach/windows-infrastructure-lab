@@ -1,0 +1,4 @@
+# Local audit outputs: do not commit real machine reports
+Audit-Windows11-*.html
+Audit-Windows11-*.pdf
+state-report*.html
