@@ -72,7 +72,7 @@ Les contenus seront classés selon quatre formats :
 | [boot-repair/](boot-repair/) | [Guide avancé de réparation du démarrage](boot-repair/guide-avance-demarrage-windows-10-11.md) |
 | [bsod/](bsod/) | [Guide avancé d’analyse des BSOD](bsod/guide-analyse-bsod-windows-10-11.md) |
 | [event-logs/](event-logs/) | Journaux Windows et Event ID utiles |
-| [defender-hardening/](defender-hardening/) | Microsoft Defender, GPO et hardening |
+| [defender-hardening/](defender-hardening/) | Microsoft Defender, GPO, hardening et kit portable d'audit |
 | [troubleshooting/](troubleshooting/) | Cas de dépannage documentés |
 
 ---
@@ -111,6 +111,8 @@ L'objectif est de montrer non seulement **ce qui fonctionne**, mais aussi **comm
 Repository actif et en construction progressive.
 
 ### Publié
+
+- [Kit portable Microsoft Defender](defender-hardening/) — prototype v0.1.0, collecte HTML/JSON, comparaison et plan de validation.
 
 - [Audit automatisé Windows 11 avec PowerShell](audit-powershell/) — script V1.0 testé sur un poste réel, documentation et feuille de route V2.
 
