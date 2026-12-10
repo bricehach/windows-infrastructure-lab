@@ -1,5 +1,11 @@
 # Historique
 
+## 0.1.1 — Correctif PowerShell 5.1
+
+- Initialisation du dossier `reports` après la liaison des paramètres, pour éviter un `$PSScriptRoot` vide lors de l'appel `powershell.exe -File`.
+- Le paramètre `-OutputDirectory` reste disponible. Aucun changement de collecte ou de sécurité.
+- Correctif publié, validation sur Windows à effectuer.
+
 ## 0.1.0 — 2026-12-09 — prototype non testé sous Windows
 
 - Audit local Defender HTML/JSON, contrôles de référence indicatifs, inventaire ASR, compteurs d'exclusions, profils firewall, événements agrégés.
