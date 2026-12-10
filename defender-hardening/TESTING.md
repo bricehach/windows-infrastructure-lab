@@ -1,6 +1,6 @@
-# Plan de validation — v0.1.0
+# Plan de validation — v0.2.0
 
-Statut : tests Windows à réaliser. Ne pas confondre publication du code et validation fonctionnelle.
+Statut : premier essai Windows 11 Pro le 10 décembre 2026 réussi (185 résultats HTML/JSON). Les autres scénarios et le comparateur restent à tester. Ne pas confondre publication du code et validation fonctionnelle.
 
 | Cas | Résultat attendu |
 |---|---|
@@ -12,7 +12,7 @@ Statut : tests Windows à réaliser. Ne pas confondre publication du code et val
 | ASR vide ou incohérent | Aucun faux contrôle attribué à une règle non identifiée |
 | Journal inaccessible ou vide | Limite signalée ou zéro événement selon le résultat réel |
 | USB avec espace dans le chemin | Lanceur fonctionnel et sortie locale |
-| Données sensibles | Pas de noms, chemins d'exclusion, messages bruts ou clés dans les sorties |
+| Données sensibles | Minimisation par défaut, aucune clé de récupération ; option de détails locaux à contrôler séparément |
 | Comparaison de deux JSON | Différences, ajouts et suppressions ; aucune modification Windows |
 | Sortie non accessible en écriture | Erreur explicite, aucune modification de protection |
 
