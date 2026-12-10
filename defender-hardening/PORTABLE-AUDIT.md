@@ -1,6 +1,6 @@
-# Windows Defender Portable Audit Toolkit — v0.1.0
+# Windows Defender Portable Audit Toolkit — v0.1.1
 
-Prototype de collecte locale, sans installation ni changement de configuration. Cibles : Windows 10/11 et Windows PowerShell 5.1. Aucun test sur un Windows réel n'a encore été réalisé pour cette version.
+Prototype de collecte locale, sans installation ni changement de configuration. Cibles : Windows 10/11 et Windows PowerShell 5.1. La V0.1.0 a produit un rapport HTML lors d'un test réel sous Windows 11 Pro. Le correctif V0.1.1 reste à valider sur Windows.
 
 ## Utilisation portable
 
@@ -11,7 +11,13 @@ Copier `scripts/Audit-Defender.ps1` et `scripts/Run-Audit-Defender.cmd` dans un 
 .\Audit-Defender.ps1 -Days 30 -OutputDirectory 'E:\Audits\PC01'
 ```
 
-Ou lancer le fichier CMD en administrateur. Le lanceur respecte la stratégie d'exécution en vigueur. Si un fichier téléchargé est bloqué, après vérification de sa provenance, `Unblock-File .\Audit-Defender.ps1` peut retirer le marquage de téléchargement ; respecter les GPO/MDM et ne pas contourner les règles de l'organisation.
+Si la stratégie locale bloque les scripts sur un poste personnel autorisé, après revue du code, on peut lancer un processus temporaire sans modifier la politique persistante :
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Audit-Defender.ps1" -OutputDirectory ".\reports" -Days 30 -OpenReport
+```
+
+Ne pas utiliser cette option pour contourner une politique organisationnelle. Ou lancer le fichier CMD en administrateur. Le lanceur respecte la stratégie d'exécution en vigueur. Si un fichier téléchargé est bloqué, après vérification de sa provenance, `Unblock-File .\Audit-Defender.ps1` peut retirer le marquage de téléchargement ; respecter les GPO/MDM et ne pas contourner les règles de l'organisation.
 
 Par défaut, deux fichiers HTML et JSON sont créés dans `reports` à côté du script, avec horodatage et suffixe aléatoire. Le HTML est imprimable en PDF avec Ctrl+P. Le JSON est destiné au comparateur. Aucun envoi automatique. Ne pas utiliser sur un ordinateur sans autorisation.
 
