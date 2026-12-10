@@ -2,7 +2,7 @@
 
 Cette section regroupera les mesures de durcissement Windows et la configuration de Microsoft Defender dans une logique contrôlée et documentée.
 
-## Kit portable — prototype v0.1.0
+## Kit portable — v0.2.0
 
 - [Guide d'utilisation et confidentialité](PORTABLE-AUDIT.md)
 - [Audit-Defender.ps1](scripts/Audit-Defender.ps1) : collecte locale HTML/JSON sans modification de configuration.
@@ -32,7 +32,7 @@ Le hardening doit réduire le risque sans casser inutilement l'usage légitime d
 
 ## Statut
 
-Prototype portable v0.1.0 publié ; validation Windows réelle à effectuer. Les profils et scripts de correction restent à développer. Le guide de hardening complet reste à consolider.
+V0.2.0 publiée et testée sur un poste Windows 11 Pro le 10 décembre 2026 ; 185 résultats, HTML et JSON produits. Validation multi-postes et comparateur à tester. Les profils et scripts de correction restent à développer. Le guide de hardening complet reste à consolider.
 
 ## Référence externe — winPEAS PowerShell
 
