@@ -73,6 +73,8 @@ Les contenus seront classés selon quatre formats :
 | [bsod/](bsod/) | [Guide avancé d’analyse des BSOD](bsod/guide-analyse-bsod-windows-10-11.md) |
 | [event-logs/](event-logs/) | Journaux Windows et Event ID utiles |
 | [defender-hardening/](defender-hardening/) | Microsoft Defender, GPO, hardening et kit portable d'audit |
+| [bitlocker/](bitlocker/) | Audit du chiffrement et sauvegarde locale de récupération — prototypes |
+| [portable-toolkit/](portable-toolkit/) | Menu d'audit multi-module — prototype |
 | [troubleshooting/](troubleshooting/) | Cas de dépannage documentés |
 
 ---
@@ -112,7 +114,9 @@ Repository actif et en construction progressive.
 
 ### Publié
 
-- [Kit portable Microsoft Defender](defender-hardening/) — prototype v0.1.0, collecte HTML/JSON, comparaison et plan de validation.
+- [Kit portable Microsoft Defender](defender-hardening/) — v0.2.0 testée sur un poste Windows 11 Pro, collecte HTML/JSON enrichie ; validation multi-postes à poursuivre.
+- [Module BitLocker](bitlocker/) — audit 1.0.0 et sauvegarde 1.1.0, prototypes à tester.
+- [Menu portable](portable-toolkit/) — lanceur et [guide de validation](portable-toolkit/TESTING.md).
 
 - [Audit automatisé Windows 11 avec PowerShell](audit-powershell/) — script V1.0 testé sur un poste réel, documentation et feuille de route V2.
 
