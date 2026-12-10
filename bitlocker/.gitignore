@@ -1,0 +1,4 @@
+reports/
+Audit-BitLocker-*.html
+Audit-BitLocker-*.json
+BitLocker-Recovery-*.txt
