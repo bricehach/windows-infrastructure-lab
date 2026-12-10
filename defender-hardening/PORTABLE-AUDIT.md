@@ -1,6 +1,6 @@
-# Windows Defender Portable Audit Toolkit — v0.1.1
+# Windows Defender Portable Audit Toolkit — v0.2.0
 
-Prototype de collecte locale, sans installation ni changement de configuration. Cibles : Windows 10/11 et Windows PowerShell 5.1. La V0.1.0 a produit un rapport HTML lors d'un test réel sous Windows 11 Pro. Le correctif V0.1.1 reste à valider sur Windows.
+Prototype de collecte locale, sans installation ni changement de configuration. Cibles : Windows 10/11 et Windows PowerShell 5.1. La V0.2.0 a produit 185 résultats et deux rapports sur un poste Windows 11 Pro. Les autres configurations restent à valider.
 
 ## Utilisation portable
 
@@ -29,6 +29,10 @@ Par défaut, deux fichiers HTML et JSON sont créés dans `reports` à côté du
 - Nombre d'exclusions et exceptions, sans leurs chemins.
 - Profils du pare-feu ActiveStore, inventaire et comptage d'événements Defender par ID, rétention disponible.
 
+- LSA/PPL, VBS/HVCI, Device Guard, TPM, Secure Boot, BitLocker, stratégie SmartScreen déclarée.
+- Paramètres CPU et planification, tâches Defender, corrélation des scans, historique des menaces et remédiations, dates ISO 8601.
+- `-IncludeLocalDetails` inclut des chemins et des noms de menaces : réserver à un usage privé, ne jamais publier les résultats.
+
 ## Interprétation
 
 P1 = investigation prioritaire ; P2 = amélioration à examiner ; REVIEW = décision selon le contexte ; UNKNOWN = donnée absente ou inaccessible ; OK = valeur attendue par le profil local indicatif ; INFO = inventaire. Ce profil n'est ni une baseline Microsoft officielle ni une preuve de conformité. Le seuil de deux jours pour l'âge des signatures est une convention de surveillance locale. Les règles ASR absentes du résultat ne sont pas automatiquement déclarées désactivées. Les modes passifs, antivirus tiers, GPO et MDM exigent une analyse contextuelle. L'état des exclusions peut être masqué par politique. Les événements sont limités à 5001 et leur rétention peut être insuffisante. Le script ne réalise aucun test de détection ni analyse antimalware active.
@@ -43,7 +47,7 @@ Utiliser deux rapports du même poste, même version de script et même fenêtre
 
 ## Confidentialité
 
-Le collecteur ne demande ni nom de machine ni nom de compte, ni chemin d'exclusion ni adresse IP, ni clé BitLocker. Les informations de version, horodatage et configuration restent sensibles. Contrôler les rapports avant partage, définir la rétention, protéger la clé USB et supprimer les rapports selon les règles de l'organisation. Ne jamais déposer de rapports réels dans le GitHub public. Le .gitignore réduit le risque de commit accidentel sans garantir la confidentialité.
+Par défaut, le collecteur minimise les détails. L'option `-IncludeLocalDetails` augmente la sensibilité du rapport. Aucune clé de récupération BitLocker n'est exportée. Les informations de version, horodatage et configuration restent sensibles. Contrôler les rapports avant partage, définir la rétention, protéger la clé USB et supprimer les rapports selon les règles de l'organisation. Ne jamais déposer de rapports réels dans le GitHub public. Le .gitignore réduit le risque de commit accidentel sans garantir la confidentialité.
 
 ## Validation et maintenance
 
