@@ -1,0 +1,12 @@
+# Private generated audit and recovery files (all directories)
+reports/
+reports-*/
+Audit-Defender-*.html
+Audit-Defender-*.json
+Audit-Defender-*.pdf
+Audit-Windows11-*.html
+Audit-BitLocker-*.html
+Audit-BitLocker-*.json
+BitLocker-Recovery-*.txt
+Defender-Config-Before.xml
+state-report*.html
