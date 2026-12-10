@@ -1,5 +1,12 @@
 # Historique
 
+## 0.2.0 — 2026-12-10
+
+- Audit enrichi : protections noyau/identités, BitLocker, ASR nommées, menaces, performances, tâches, corrélation des scans, dates ISO 8601.
+- Premier essai Windows 11 Pro : 185 résultats, HTML/JSON produits sans erreur de collecte signalée. Pas de rapport personnel publié.
+- Limites : SmartScreen déclaré seulement, identifiants de scans non stables, compatibilité multi-postes et comparateur non validés. Les compteurs ne sont pas un score de conformité.
+
+
 ## 0.1.1 — Correctif PowerShell 5.1
 
 - Initialisation du dossier `reports` après la liaison des paramètres, pour éviter un `$PSScriptRoot` vide lors de l'appel `powershell.exe -File`.
