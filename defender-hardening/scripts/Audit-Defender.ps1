@@ -9,12 +9,16 @@
 #>
 [CmdletBinding()]
 param(
-    [string]$OutputDirectory = (Join-Path $PSScriptRoot 'reports'),
+    [string]$OutputDirectory,
     [ValidateRange(1,90)][int]$Days = 14,
     [switch]$OpenReport
 )
 $ErrorActionPreference = 'Stop'
-$version = '0.1.0'
+# Resolve the default after parameter binding (Windows PowerShell 5.1 -File).
+if ([string]::IsNullOrWhiteSpace($OutputDirectory)) {
+    $OutputDirectory = Join-Path -Path $PSScriptRoot -ChildPath 'reports'
+}
+$version = '0.1.1'
 $rows = New-Object 'System.Collections.Generic.List[object]'
 $issues = New-Object 'System.Collections.Generic.List[string]'
 function Add-Check {
